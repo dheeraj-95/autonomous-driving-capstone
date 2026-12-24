@@ -5,6 +5,8 @@ One Streamlit app, two tabs:
 1. **Vehicle Detection:** upload a road image and see every vehicle found, with its type, box and confidence.
 2. **Autopilot Safety Dashboard:** what 294 fatal Tesla events show, and do not show, about Autopilot.
 
+**Live app:** https://autonomous-driving-project.streamlit.app/
+
 ## Run it on your computer
 
 ```bash
@@ -16,19 +18,11 @@ streamlit run app.py
 
 ## Deploy it on Streamlit Community Cloud
 
-1. Create a public GitHub repo and push this folder:
-   ```bash
-   git init
-   git add .
-   git commit -m "Autonomous driving capstone"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-NAME/autonomous-driving-capstone.git
-   git push -u origin main
-   ```
-2. Sign in to https://share.streamlit.io with GitHub.
-3. Choose **Create app**, then the repo, branch `main` and file `app.py`.
-4. Under **Advanced settings**, pick Python 3.13 (the version this was tested on), then choose **Deploy**. The first start installs TensorFlow and takes several minutes.
-5. Add the live link here.
+The app is deployed at https://autonomous-driving-project.streamlit.app/ from the `main` branch of https://github.com/dheeraj-95/autonomous-driving-capstone. To deploy your own copy:
+
+1. Sign in to https://share.streamlit.io with GitHub.
+2. Choose **Create app**, then the repo, branch `main` and file `app.py`.
+3. Under **Advanced settings**, pick Python 3.13 (the version this was tested on), then choose **Deploy**. The first start installs TensorFlow and takes several minutes.
 
 The app needs about 1.6 GB of memory. Streamlit lists 2.7 GB as the maximum for a free app.
 
