@@ -7,6 +7,8 @@ One Streamlit app, two tabs:
 
 **Live app:** https://autonomous-driving-project.streamlit.app/
 
+![Vehicle Detection tab: 19 cars found in a crowded scene](Images/app_tab1_crowded.png)
+
 ## Run it on your computer
 
 ```bash
@@ -26,7 +28,25 @@ The app is deployed at https://autonomous-driving-project.streamlit.app/ from th
 
 The app needs about 1.6 GB of memory. Streamlit lists 2.7 GB as the maximum for a free app.
 
-`.gitignore` keeps the images, the raw files (which contain victims' names) and the training checkpoints off GitHub.
+`.gitignore` keeps the training images, the raw files (which contain victims' names) and the training checkpoints off GitHub.
+
+## Screenshots
+
+**Vehicle Detection:** each vehicle's type, box and confidence, here a bus and a car
+
+![Vehicle Detection tab on the bus sample](Images/app_tab1_bus.png)
+
+**Why this model?** test scores of the three approaches (custom CNN, MobileNetV2, RetinaNet)
+
+![Model comparison inside the Vehicle Detection tab](Images/app_tab1_model_scores.png)
+
+**Autopilot Safety Dashboard:** headline numbers, and Autopilot vs non-Autopilot events
+
+![Autopilot Safety Dashboard, top of the tab](Images/app_tab2_top.png)
+
+**When and where:** events per year and month, by weekday, and by US state
+
+![Autopilot Safety Dashboard, when and where](Images/app_tab2_when_where.png)
 
 ## Part 1: vehicle detection
 
