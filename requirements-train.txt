@@ -1,0 +1,8 @@
+# Extra libraries for the notebooks (install requirements.txt first)
+scikit-learn
+scipy
+matplotlib
+seaborn
+pycocotools
+ipykernel
+kaleido

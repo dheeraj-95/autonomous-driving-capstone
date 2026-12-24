@@ -1,0 +1,4 @@
+model,accuracy,macro_f1,mean_iou,iou_50,map_50,map_50_95,cpu_ms_per_image,size_mb
+1 Custom CNN,0.613,0.212,0.073,0.021,,,72.85,5.604
+2 MobileNetV2,0.647,0.381,0.173,0.109,,,136.649,13.62
+3 RetinaNet,0.712,0.382,0.591,0.675,0.284,0.172,852.103,187.235

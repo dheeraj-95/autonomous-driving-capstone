@@ -1,0 +1,4 @@
+approach,epochs,best_val_loss,minutes,parameters
+1 Custom CNN,20,1.4734,59.3,459983
+2 MobileNetV2,17,1.1898,33.0,2589775
+3 RetinaNet,5,0.0536,79.7,36590407

@@ -1,0 +1,10 @@
+﻿# Used by the app and by Streamlit Community Cloud
+tensorflow==2.22.1
+keras==3.16.0
+keras-hub==0.34.1
+h5py==3.15.1
+opencv-python-headless>=4.10
+streamlit==1.69.0
+plotly==7.3.0
+pandas>=2.2
+numpy

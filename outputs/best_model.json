@@ -1,0 +1,5 @@
+{
+ "approach": "RetinaNet",
+ "kind": "detector",
+ "input_size": 384
+}
